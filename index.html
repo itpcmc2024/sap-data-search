@@ -9,14 +9,10 @@
     /* หน้า GitHub เป็นเพียงกรอบแสดง GAS ไม่เก็บข้อมูลหรือรหัสผ่าน */
     html, body { margin:0; width:100%; height:100%; overflow:hidden; font:14px system-ui,sans-serif; background:#f4f8fb; }
     body { display:flex; flex-direction:column; }
-    nav { padding:7px 12px; text-align:right; background:#e3f1ed; }
-    nav a { color:#245e58; text-decoration:none; }
-    iframe { flex:1; width:100%; min-height:0; border:0; }
+    iframe { display:block; width:100%; height:100%; border:0; }
   </style>
 </head>
 <body>
-  <!-- ลิงก์สำรองกรณีเบราว์เซอร์หรือ Google ไม่อนุญาต iframe -->
-  <nav><a href="https://script.google.com/macros/s/AKfycbydqsMO8sen7si6DAgH36nfytWDxBjXpLiA299R7inZ-lZAZ8v05k7nHOqzJIi_dPcH/exec" target="_blank" rel="noopener noreferrer">เปิดระบบโดยตรง ↗</a></nav>
-  <iframe title="ระบบค้นหาข้อมูล SAP" src="https://script.google.com/macros/s/AKfycbydqsMO8sen7si6DAgH36nfytWDxBjXpLiA299R7inZ-lZAZ8v05k7nHOqzJIi_dPcH/exec" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  <iframe title="ระบบค้นหาข้อมูล SAP" src="https://script.google.com/macros/s/AKfycbydqsMO8sen7si6DAgH36nfytWDxBjXpLiA299R7inZ-lZAZ8v05k7nHOqzJIi_dPcH/exec" allow="clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </body>
 </html>
